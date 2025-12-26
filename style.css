@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    text-align: center;
+    padding: 2rem 0;
+}
+
+header h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+header p {
+    font-size: 1.5rem;
+    color: #555;
+}
+
+.changlog {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 1rem auto;
+    height: 60%;
+}
+
+.changlog .point {
+    display: grid;
+    width: 50%;
+    grid-template-columns: 1.8fr 15px 2fr;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    color: #b2b2b2;
+    transition: all 0.3s;
+}
+
+.changlog .point:hover {
+    color: #000;
+    cursor: pointer;
+}
+
+.changlog .point .date {
+    text-align: right;
+    font-size: 1.2rem;
+    padding: 1rem 0;
+}
+
+.changlog .point .dot-line {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.changlog .point .dot-line .dot {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background-color: #000;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+.changlog .point .dot-line .line {
+    position: absolute;
+    width: 1px;
+    height: 100%;
+    background-color: #000;
+    padding: 60px 0;
+}
+
+.changlog .point .content {
+    font-size: 1rem;
+    padding: 1rem 0;
+}
+
+.changlog .point .content h2 {
+    font-size: 1.2rem;
+}
+
+.sec-button {
+    padding: 2rem;
+    text-align: center;
+}
+
+.sec-button button {
+    padding: 1rem 2rem;;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 15px;
+    background-color: #001f3f;
+    color: #fff;
+    cursor: pointer;
+}
+
+.sec-button button:hover {
+    background-color: #000033;
+}
+
+@media (max-width: 920px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    .changlog .point .date {
+        font-size: 1rem;
+    }
+
+    .changlog .point .content h2 {
+        font-size: 1rem;
+    }
+
+    .sec-button button {
+        font-size: 1rem;
+    }
+}
